@@ -30,8 +30,8 @@ Every command assumes `../.env` exists: copy `.env.example` at the repository ro
 | [`src/server.ts`](src/server.ts) | Authorisation: the smallest honest version |
 | [`src/02-sdk-client.ts`](src/02-sdk-client.ts) | Clients: the SDK, then the AI SDK |
 | [`src/03-ai-sdk.ts`](src/03-ai-sdk.ts) | Clients: the SDK, then the AI SDK |
-| [`src/06-mastra.ts`](src/06-mastra.ts) | Mastra as a client |
-| [`src/04-pinning.ts`](src/04-pinning.ts) | Third-party servers: trust is a decision |
+| [`src/04-mastra.ts`](src/04-mastra.ts) | Mastra as a client |
+| [`src/06-pinning.ts`](src/06-pinning.ts) | Third-party servers: trust is a decision |
 
 ## Supporting files not printed in the book
 

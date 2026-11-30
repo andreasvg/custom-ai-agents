@@ -10,7 +10,7 @@ Generated from the book by `tools/make_code_readmes.py`; do not edit by hand.
 (cd ch08 && npm ci)   # this chapter imports code from ch08/
 cd ch14
 npm ci
-node --env-file=../.env src/03-ai-sdk-model.ts
+node --env-file=../.env src/01-ai-sdk-model.ts
 ```
 
 Every command assumes `../.env` exists: copy `.env.example` at the repository root to `.env` and add your key.
@@ -26,12 +26,12 @@ Every command assumes `../.env` exists: copy `.env.example` at the repository ro
 | File | Section |
 |---|---|
 | [`src/model.ts`](src/model.ts) | Setting up |
-| [`src/03-ai-sdk-model.ts`](src/03-ai-sdk-model.ts) | Setting up |
+| [`src/01-ai-sdk-model.ts`](src/01-ai-sdk-model.ts) | Setting up |
 | [`src/tools/lookup-booking.ts`](src/tools/lookup-booking.ts) | Porting the agent and its tools |
 | [`src/agents.ts`](src/agents.ts) | Porting the agent and its tools |
-| [`src/01-first-run.ts`](src/01-first-run.ts) | Porting the agent and its tools |
+| [`src/02-first-run.ts`](src/02-first-run.ts) | Porting the agent and its tools |
 | [`src/compare/agent.ts`](src/compare/agent.ts) | Porting the agent and its tools |
-| [`src/02-approval.ts`](src/02-approval.ts) | Porting the agent and its tools |
+| [`src/03-approval.ts`](src/03-approval.ts) | Porting the agent and its tools |
 | [`src/mastra/index.ts`](src/mastra/index.ts) | Studio: looking inside |
 
 ## Supporting files not printed in the book

@@ -30,9 +30,9 @@ Every command assumes `../.env` exists: copy `.env.example` at the repository ro
 | [`src/instructions.ts`](src/instructions.ts) | The enquiry classifier |
 | [`src/classify.ts`](src/classify.ts) | The enquiry classifier |
 | [`src/rules.ts`](src/rules.ts) | Schema-valid is not correct |
-| [`src/05-failure-paths.ts`](src/05-failure-paths.ts) | Invalid output, retries and the abstain path |
-| [`src/03-choice-and-array.ts`](src/03-choice-and-array.ts) | Other shapes, streaming and tool calls |
-| [`src/04-stream-partial.ts`](src/04-stream-partial.ts) | Other shapes, streaming and tool calls |
+| [`src/03-failure-paths.ts`](src/03-failure-paths.ts) | Invalid output, retries and the abstain path |
+| [`src/04-choice-and-array.ts`](src/04-choice-and-array.ts) | Other shapes, streaming and tool calls |
+| [`src/05-stream-partial.ts`](src/05-stream-partial.ts) | Other shapes, streaming and tool calls |
 
 ## Supporting files not printed in the book
 
