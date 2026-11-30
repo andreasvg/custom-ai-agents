@@ -21,7 +21,7 @@ npm ci
 node --env-file=../.env src/01-first-call.ts
 ```
 
-Each folder is a self-contained npm project with its own pinned versions, so you can start at any chapter. Later chapters carry forward copies of earlier files (`config.ts`, `model.ts` and so on) rather than importing across folders. One `.env` at the root serves every chapter. Each folder's README lists its files in the order the book prints them.
+Each folder is a self-contained npm project with its own pinned versions, so you can start at any chapter. Later chapters carry forward copies of earlier files (`config.ts`, `model.ts` and so on) rather than importing across folders. The one exception is Chapter 14's comparison, which imports the Chapter 8 agent unchanged, so run `npm ci` in `ch08` too. One `.env` at the root serves every chapter. Each folder's README lists its files in the order the book prints them.
 
 The tag `edition-1` marks the code exactly as printed; `main` carries fixes since.
 

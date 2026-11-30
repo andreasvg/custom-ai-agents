@@ -7,6 +7,7 @@ Generated from the book by `tools/make_code_readmes.py`; do not edit by hand.
 ## Run it
 
 ```sh
+(cd ch08 && npm ci)   # this chapter imports code from ch08/
 cd ch14
 npm ci
 node --env-file=../.env src/03-ai-sdk-model.ts

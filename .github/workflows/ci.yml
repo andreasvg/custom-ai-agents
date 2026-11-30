@@ -36,6 +36,11 @@ jobs:
           node-version: "24"
           cache: npm
           cache-dependency-path: ${{ matrix.folder }}/package-lock.json
+      - name: Install chapters this one imports from (e.g. ch14 -> ch08)
+        run: |
+          for dep in $(grep -rhoE "'(\.\./)+(ch[0-9]+|app[A-Z])/" src | grep -oE '(ch[0-9]+|app[A-Z])' | sort -u); do
+            (cd "../$dep" && npm ci)
+          done
       - run: npm ci
       - run: npm run typecheck
       - name: Offline tests
