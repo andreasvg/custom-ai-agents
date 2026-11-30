@@ -9,6 +9,7 @@ Generated from the book by `tools/make_code_readmes.py`; do not edit by hand.
 ```sh
 cd ch21
 npm ci
+test -f secrets/db_password.txt || (mkdir -p secrets && openssl rand -hex 16 > secrets/db_password.txt)   # not in the repo
 docker compose up -d --wait
 ```
 

@@ -29,6 +29,17 @@ services:
       PHOENIX_WORKING_DIR: /data
       # Local only. Phoenix 22 turns authentication on by default.
       PHOENIX_ENABLE_AUTH: "false"
+    healthcheck: # the image has Python but no shell
+      test:
+        - CMD
+        - python
+        - -c
+        - >-
+          import urllib.request;
+          urllib.request.urlopen('http://localhost:6006/healthz')
+      interval: 2s
+      timeout: 3s
+      retries: 30
     volumes:
       - phoenix:/data
 

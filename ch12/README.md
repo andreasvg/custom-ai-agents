@@ -10,6 +10,7 @@ Generated from the book by `tools/make_code_readmes.py`; do not edit by hand.
 cd ch12
 npm ci
 docker compose up -d --wait
+node --env-file=../.env src/migrate.ts   # once, after the database starts
 ```
 
 Every command assumes `../.env` exists: copy `.env.example` at the repository root to `.env` and add your key.

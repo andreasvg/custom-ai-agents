@@ -11,6 +11,7 @@ cd appA
 npm ci
 docker compose up -d --wait
 docker compose exec ollama ollama pull qwen2.5:1.5b
+docker compose exec ollama ollama pull nomic-embed-text
 ```
 
 Every command assumes `../.env` exists: copy `.env.example` at the repository root to `.env` and add your key.

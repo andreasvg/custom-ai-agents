@@ -9,7 +9,9 @@ Generated from the book by `tools/make_code_readmes.py`; do not edit by hand.
 ```sh
 cd ch20
 npm ci
-docker compose up -d --build --wait
+test -f secrets/db_password.txt || (mkdir -p secrets && openssl rand -hex 16 > secrets/db_password.txt)   # not in the repo
+docker compose up -d --wait db              # the numbered listings need only the database
+# docker compose up -d --build --wait     # the full stack, for the last listing
 ```
 
 Every command assumes `../.env` exists: copy `.env.example` at the repository root to `.env` and add your key.
