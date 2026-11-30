@@ -1,0 +1,6 @@
+From: Sophie Lund <sophie@example.com>
+Subject: generator died - PPH-22310 - urgent
+
+The generator on PPH-22310 cut out twenty minutes ago and will not
+restart. We have 200 guests arriving in two hours and no power for
+the kitchen. Please send an engineer or a swap to Meanwood, Leeds.

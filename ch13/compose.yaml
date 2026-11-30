@@ -1,0 +1,20 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg18
+    ports:
+      - "127.0.0.1:5413:5432"
+    environment:
+      POSTGRES_USER: pickle
+      POSTGRES_PASSWORD: pickle
+      POSTGRES_DB: pickle
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pickle -d pickle"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+volumes:
+  pgdata:

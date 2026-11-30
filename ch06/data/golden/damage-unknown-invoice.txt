@@ -1,0 +1,5 @@
+From: Ed Lowry <ed@example.com>
+Subject: charge on INV-90001
+
+I have been billed 85 pounds for a bent barrier on INV-90001. It was
+bent when it arrived. Please remove the charge.

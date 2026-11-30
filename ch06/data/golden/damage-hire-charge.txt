@@ -1,0 +1,7 @@
+From: Ian Whelan <ian@example.com>
+Subject: INV-77815 damage charge
+
+You have charged me 120 pounds on INV-77815 for a cracked screen on
+the lift control panel. It was already cracked when it was
+delivered to our Sheffield site and I did not report it because I did
+not think it mattered. I do not accept this charge.

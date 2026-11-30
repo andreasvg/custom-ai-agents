@@ -1,0 +1,5 @@
+From: Neil Foster <neil@example.com>
+Subject: extension, booking PPH-2093
+
+Please extend booking PPH-2093 by three days. The plasterers are
+behind. Many thanks, Neil

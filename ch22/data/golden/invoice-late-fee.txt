@@ -1,0 +1,5 @@
+From: Ian Whelan <ian@example.com>
+Subject: late fee?
+
+Why is there a 25 pound late fee on INV-77815? We returned the lift
+on the day it was due. Please explain or remove it.

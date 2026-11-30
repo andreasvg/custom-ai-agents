@@ -1,0 +1,21 @@
+{
+  "name": "ch10-embeddings-and-vector-search",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.12"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "4.0.126",
+    "ai": "7.0.185",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "@types/pg": "8.23.1",
+    "typescript": "7.0.2"
+  }
+}

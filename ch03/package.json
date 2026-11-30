@@ -1,0 +1,20 @@
+{
+  "name": "ch03-first-calls",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.12"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "4.0.126",
+    "@ai-sdk/openai-compatible": "3.0.97",
+    "ai": "7.0.185"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2"
+  }
+}

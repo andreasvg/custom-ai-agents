@@ -1,0 +1,47 @@
+# Typecheck every chapter and run the tests that need no API key or database.
+# Live-model evals (ch06 `npm run eval`, ch22) are run by hand, not in CI.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1" # weekly, to catch upstream breakage
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      folders: ${{ steps.find.outputs.folders }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: find
+        run: echo "folders=$(ls -d */ | grep -E '^(ch[0-9]+|app[A-Z])/$' | tr -d / | jq -Rsc 'split("\n")[:-1]')" >> "$GITHUB_OUTPUT"
+
+  check:
+    needs: list
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        folder: ${{ fromJson(needs.list.outputs.folders) }}
+    defaults:
+      run:
+        working-directory: ${{ matrix.folder }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: ${{ matrix.folder }}/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - name: Offline tests
+        run: |
+          if node -e 'const t=require("./package.json").scripts?.test??"";process.exit(t&&!t.includes("env-file")?0:1)'; then
+            npm test
+          else
+            echo "No offline tests in ${{ matrix.folder }}"
+          fi

@@ -1,0 +1,39 @@
+{
+  "bookings": {
+    "PPH-20931": {
+      "customer": "Dana Okafor",
+      "depot": "Leeds"
+    },
+    "PPH-21544": {
+      "customer": "Tom Reyes",
+      "depot": "Harrogate"
+    },
+    "PPH-21877": {
+      "customer": "Mo Hassan",
+      "depot": "Harrogate"
+    },
+    "PPH-22310": {
+      "customer": "Alison Greer",
+      "depot": "Leeds"
+    },
+    "PPH-21702": {
+      "customer": "Lee Barker",
+      "depot": "York"
+    },
+    "PPH-22045": {
+      "customer": "Ian Whelan",
+      "depot": "Sheffield"
+    }
+  },
+  "invoices": {
+    "INV-77810": {
+      "booking": "PPH-21544"
+    },
+    "INV-77812": {
+      "booking": "PPH-21702"
+    },
+    "INV-77815": {
+      "booking": "PPH-22045"
+    }
+  }
+}

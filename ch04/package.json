@@ -1,0 +1,21 @@
+{
+  "name": "ch04-conversations-and-streaming",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.12"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "4.0.126",
+    "@hono/node-server": "2.1.11",
+    "ai": "7.0.185",
+    "hono": "4.13.23"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,43 @@
+import type { Question } from './questions.ts';
+
+// A second set, written to separate the methods: exact terms that a
+// keyword index catches and meaning-based search can blur, and
+// paraphrases that share almost no words with the source text.
+export const hardQuestions: Question[] = [
+  { q: 'Which IPAF category covers a scissor lift driven while raised?',
+    doc: 'safety-requirements',
+    answer: '3b (mobile, driven while raised)' },
+  { q: 'Do I need a PASMA ticket for a five metre tower?',
+    doc: 'safety-requirements',
+    answer: 'holding a PASMA certificate' },
+  { q: 'At what wind speed in metres per second do I stop work?',
+    doc: 'safety-requirements',
+    answer: '12.5 metres per second' },
+  { q: 'Does the Sheffield yard have a crane?',
+    doc: 'sheffield-depot-notes',
+    answer: 'loading ramp but no crane' },
+  { q: 'Does delivering a marquee need a tail-lift?',
+    doc: 'delivery-and-collection',
+    answer: 'tail-lift or crane' },
+  { q: 'The kit stayed at my site after the hire period. What now?',
+    doc: 'delivery-and-collection',
+    answer: 'counts as late return' },
+  { q: 'Nobody answered the door when the lorry arrived. Charged?',
+    doc: 'delivery-and-collection',
+    answer: 'waits for fifteen minutes' },
+  { q: 'Can I take the generator to Dublin for a wedding?',
+    doc: 'terms-of-hire',
+    answer: 'taken outside the United Kingdom' },
+  { q: 'Who pays if the kit is nicked from my site overnight?',
+    doc: 'terms-of-hire',
+    answer: 'theft, fire and loss of the equipment' },
+  { q: 'What is the most I pay towards a repair with the waiver?',
+    doc: 'damage-waiver',
+    answer: 'no more than the first £100' },
+  { q: 'Is a Friday to Monday hire charged as two days?',
+    doc: 'terms-of-hire',
+    answer: 'one and a half days' },
+  { q: 'The scratch on the machine was there before I took it.',
+    doc: 'damage-waiver',
+    answer: 'A charge is removed where the earlier photographs' },
+];

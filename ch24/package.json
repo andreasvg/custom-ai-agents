@@ -1,0 +1,26 @@
+{
+  "name": "ch24-capstone-sql-analytics",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.12"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --env-file=../.env --test src/*.test.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "4.0.126",
+    "ai": "7.0.185",
+    "libpg-query": "18.3.0",
+    "pg": "8.23.1",
+    "pg-cursor": "2.22.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "@types/pg": "8.23.1",
+    "@types/pg-cursor": "2.7.2",
+    "typescript": "7.0.2"
+  }
+}

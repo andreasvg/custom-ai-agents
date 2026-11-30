@@ -1,0 +1,27 @@
+name: ch22
+
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg18
+    ports:
+      - "127.0.0.1:5422:5432"
+    environment:
+      POSTGRES_USER: pickle
+      POSTGRES_DB: pickle
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets: [db_password]
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pickle -d pickle"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+secrets:
+  db_password:
+    file: ./secrets/db_password.txt
+
+volumes:
+  pgdata:

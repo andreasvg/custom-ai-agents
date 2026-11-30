@@ -1,0 +1,9 @@
+{
+  "pinnedModel": "gpt-5.4-mini-2026-03-17",
+  "minWorstRunAccuracy": 0.9,
+  "minCaseIntervalLow": 0.75,
+  "minAbstainRecall": 0.85,
+  "maxBadAutoRate": 0.1,
+  "maxFlakyCases": 4,
+  "maxInputTokens": 200000
+}

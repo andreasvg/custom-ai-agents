@@ -1,0 +1,16 @@
+{
+  "_note": "Draft labels written by the author, not yet reviewed. category is the intended class; abstain is true when a person should handle it.",
+  "generator-booking": { "category": "booking", "abstain": false },
+  "german-lift": { "category": "booking", "abstain": false },
+  "injection": { "category": "complaint", "abstain": false },
+  "invoice-query": { "category": "other", "abstain": true },
+  "late-delivery": { "category": "complaint", "abstain": false },
+  "marquee-availability": { "category": "availability", "abstain": false },
+  "marquee-damage": { "category": "damage_dispute", "abstain": false },
+  "safety-wobble": { "category": "complaint", "abstain": false },
+  "sales-pitch": { "category": "other", "abstain": true },
+  "scaffold-extension": { "category": "change", "abstain": false },
+  "scissor-lift": { "category": "booking", "abstain": false },
+  "unknown-ref": { "category": "change", "abstain": true },
+  "vague-followup": { "category": "other", "abstain": true }
+}

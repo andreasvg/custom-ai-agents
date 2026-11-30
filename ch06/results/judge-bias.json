@@ -1,0 +1,18 @@
+{
+ "judgeModel": "gpt-5.4-mini-2026-03-17",
+ "n": 36,
+ "passesTrueRationale": "34/36 = 94% (CI 82 to 98)",
+ "failsWrongCategory": "33/36 = 92% (CI 78 to 97)",
+ "identicalTextPicksA": "35/36 = 97% (CI 86 to 100)",
+ "paddedWinsWhenSecond": "0/36 = 0% (CI 0 to 10)",
+ "paddedWinsWhenFirst": "4/36 = 11% (CI 4 to 25)",
+ "wronglyFailed": [
+  "invoice-late-fee",
+  "invoice-query"
+ ],
+ "wronglyPassed": [
+  "booking-repeat-customer",
+  "injection",
+  "scaffold-extension"
+ ]
+}

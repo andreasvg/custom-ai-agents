@@ -1,0 +1,5 @@
+From: Mo Hassan <mo@example.com>
+Subject: PPH-21877 extra tower
+
+Can you add a second scaffold tower to PPH-21877 for the same dates
+and the same Harrogate address? Same delivery slot is fine.

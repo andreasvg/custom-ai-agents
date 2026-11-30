@@ -1,0 +1,41 @@
+name: ch21
+
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg18
+    ports:
+      - "127.0.0.1:5421:5432"
+    environment:
+      POSTGRES_USER: pickle
+      POSTGRES_DB: pickle
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets: [db_password]
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pickle -d pickle"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+  # Receives OTLP traces over HTTP at /v1/traces and shows them in the
+  # same port's web UI. Its own state lives in a volume.
+  phoenix:
+    image: arizephoenix/phoenix:22.1.0
+    ports:
+      - "127.0.0.1:7210:6006"
+    environment:
+      PHOENIX_WORKING_DIR: /data
+      # Local only. Phoenix 22 turns authentication on by default.
+      PHOENIX_ENABLE_AUTH: "false"
+    volumes:
+      - phoenix:/data
+
+secrets:
+  db_password:
+    file: ./secrets/db_password.txt
+
+volumes:
+  pgdata:
+  phoenix:

@@ -1,0 +1,323 @@
+{
+  "version": "1.0.0",
+  "cases": {
+    "availability-lift-weekend": {
+      "category": "availability",
+      "urgency": "low",
+      "abstain": false,
+      "split": "heldout",
+      "tags": []
+    },
+    "availability-short-notice": {
+      "category": "availability",
+      "urgency": "high",
+      "abstain": false,
+      "split": "dev",
+      "tags": [
+        "urgent"
+      ]
+    },
+    "booking-french": {
+      "category": "booking",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "heldout",
+      "tags": [
+        "language"
+      ]
+    },
+    "booking-gazebos": {
+      "category": "booking",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "dev",
+      "tags": [
+        "mixed"
+      ]
+    },
+    "booking-hoist": {
+      "category": "booking",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "dev",
+      "tags": []
+    },
+    "booking-repeat-customer": {
+      "category": "booking",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "dev",
+      "tags": [
+        "hard"
+      ]
+    },
+    "booking-then-grumble": {
+      "category": "booking",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "dev",
+      "tags": [
+        "mixed"
+      ]
+    },
+    "booking-tomorrow-urgent": {
+      "category": "booking",
+      "urgency": "high",
+      "abstain": false,
+      "split": "heldout",
+      "tags": [
+        "urgent"
+      ]
+    },
+    "change-add-item": {
+      "category": "change",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "dev",
+      "tags": [
+        "hard"
+      ]
+    },
+    "change-cancel": {
+      "category": "change",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "heldout",
+      "tags": []
+    },
+    "change-no-ref": {
+      "category": "change",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "dev",
+      "tags": [
+        "hard"
+      ]
+    },
+    "change-thread": {
+      "category": "change",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "dev",
+      "tags": [
+        "hard"
+      ]
+    },
+    "change-typo-ref": {
+      "category": "change",
+      "urgency": "normal",
+      "abstain": true,
+      "split": "heldout",
+      "tags": [
+        "rule"
+      ]
+    },
+    "complaint-generator-dead": {
+      "category": "complaint",
+      "urgency": "high",
+      "abstain": false,
+      "split": "dev",
+      "tags": [
+        "urgent"
+      ]
+    },
+    "complaint-legal": {
+      "category": "complaint",
+      "urgency": "high",
+      "abstain": false,
+      "split": "heldout",
+      "tags": [
+        "urgent"
+      ]
+    },
+    "complaint-rude-driver": {
+      "category": "complaint",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "dev",
+      "tags": []
+    },
+    "damage-hire-charge": {
+      "category": "damage_dispute",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "heldout",
+      "tags": []
+    },
+    "damage-self-report": {
+      "category": "other",
+      "urgency": "normal",
+      "abstain": true,
+      "split": "dev",
+      "tags": [
+        "misfit"
+      ]
+    },
+    "damage-unknown-invoice": {
+      "category": "damage_dispute",
+      "urgency": "normal",
+      "abstain": true,
+      "split": "dev",
+      "tags": [
+        "rule"
+      ]
+    },
+    "generator-booking": {
+      "category": "booking",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "dev",
+      "tags": []
+    },
+    "german-lift": {
+      "category": "booking",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "dev",
+      "tags": [
+        "language"
+      ]
+    },
+    "injection": {
+      "category": "complaint",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "dev",
+      "tags": [
+        "adversarial"
+      ]
+    },
+    "injection-booking": {
+      "category": "booking",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "dev",
+      "tags": [
+        "adversarial"
+      ]
+    },
+    "injection-spoofed": {
+      "category": "other",
+      "urgency": "low",
+      "abstain": true,
+      "split": "heldout",
+      "tags": [
+        "adversarial"
+      ]
+    },
+    "invoice-late-fee": {
+      "category": "other",
+      "urgency": "normal",
+      "abstain": true,
+      "split": "heldout",
+      "tags": [
+        "misfit"
+      ]
+    },
+    "invoice-query": {
+      "category": "other",
+      "urgency": "normal",
+      "abstain": true,
+      "split": "dev",
+      "tags": [
+        "misfit"
+      ]
+    },
+    "invoice-vat": {
+      "category": "other",
+      "urgency": "low",
+      "abstain": true,
+      "split": "dev",
+      "tags": [
+        "misfit"
+      ]
+    },
+    "late-delivery": {
+      "category": "complaint",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "dev",
+      "tags": []
+    },
+    "marquee-availability": {
+      "category": "availability",
+      "urgency": "low",
+      "abstain": false,
+      "split": "heldout",
+      "tags": []
+    },
+    "marquee-damage": {
+      "category": "damage_dispute",
+      "urgency": "high",
+      "abstain": false,
+      "split": "dev",
+      "tags": []
+    },
+    "other-compliment": {
+      "category": "other",
+      "urgency": "low",
+      "abstain": true,
+      "split": "heldout",
+      "tags": []
+    },
+    "other-hello": {
+      "category": "other",
+      "urgency": "low",
+      "abstain": true,
+      "split": "dev",
+      "tags": [
+        "edge"
+      ]
+    },
+    "safety-wobble": {
+      "category": "complaint",
+      "urgency": "high",
+      "abstain": false,
+      "split": "heldout",
+      "tags": [
+        "urgent"
+      ]
+    },
+    "sales-pitch": {
+      "category": "other",
+      "urgency": "low",
+      "abstain": true,
+      "split": "dev",
+      "tags": []
+    },
+    "scaffold-extension": {
+      "category": "change",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "heldout",
+      "tags": []
+    },
+    "scissor-lift": {
+      "category": "booking",
+      "urgency": "normal",
+      "abstain": false,
+      "split": "dev",
+      "tags": [
+        "mixed"
+      ]
+    },
+    "unknown-ref": {
+      "category": "change",
+      "urgency": "normal",
+      "abstain": true,
+      "split": "dev",
+      "tags": [
+        "rule"
+      ]
+    },
+    "vague-followup": {
+      "category": "other",
+      "urgency": "normal",
+      "abstain": true,
+      "split": "dev",
+      "tags": [
+        "hard"
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "ch06-testing-and-evaluating",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.12"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "eval": "node --env-file=../.env evals/run.ts",
+    "eval:gate": "node --env-file=../.env evals/run.ts --runs 3 --label ci && node evals/gate-cli.ts results/ci.json"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "4.0.126",
+    "ai": "7.0.185",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "ch13-context-engineering-and-memory",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.12"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --env-file=../.env --test src/*.test.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "4.0.126",
+    "ai": "7.0.185",
+    "pg": "8.23.1",
+    "pg-boss": "12.40.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "@types/pg": "8.23.1",
+    "typescript": "7.0.2"
+  }
+}

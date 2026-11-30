@@ -1,0 +1,63 @@
+name: ch20
+
+x-app: &app
+  build: .
+  image: ch20-app
+  restart: unless-stopped
+  depends_on:
+    db:
+      condition: service_healthy
+  environment: &app-env
+    DB_HOST: db
+    DB_PORT: "5432"
+    DB_PASSWORD_FILE: /run/secrets/db_password
+  env_file:
+    - config/${APP_ENV:-dev}.env
+  secrets: [db_password]
+
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg18
+    ports:
+      - "127.0.0.1:5420:5432"
+    environment:
+      POSTGRES_USER: pickle
+      POSTGRES_DB: pickle
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets: [db_password]
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pickle -d pickle"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+  # Takes requests. Holds no model key.
+  api:
+    <<: *app
+    command: ["node", "src/api/main.ts"]
+    ports:
+      - "127.0.0.1:7200:3000"
+    healthcheck:
+      test: ["CMD", "node", "src/api/health.ts"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Does the slow work. The only service that holds the model key.
+  worker:
+    <<: *app
+    command: ["node", "src/worker/main.ts"]
+    stop_grace_period: 30s
+    env_file:
+      - config/${APP_ENV:-dev}.env
+      - ${MODEL_ENV_FILE:-../.env}
+
+secrets:
+  db_password:
+    file: ./secrets/db_password.txt
+
+volumes:
+  pgdata:

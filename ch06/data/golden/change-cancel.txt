@@ -1,0 +1,5 @@
+From: Lee Barker <lee@example.com>
+Subject: cancel PPH-21702
+
+The event has been called off. Please cancel booking PPH-21702 and
+let me know what happens about the deposit.

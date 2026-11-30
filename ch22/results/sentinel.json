@@ -1,0 +1,640 @@
+{
+ "startedAt": "2026-11-30T15:08:52.905Z",
+ "label": "sentinel",
+ "variant": "current",
+ "requestedModel": "gpt-5.4-mini",
+ "modelsSeen": [
+  "gpt-5.4-mini-2026-03-17"
+ ],
+ "datasetVersion": "1.0.0",
+ "datasetHash": "21dc0dfc372a",
+ "identity": "aa0ad14af4",
+ "instructionsHash": "94468a7f5dbd",
+ "runsPerCase": 1,
+ "split": "all",
+ "liveCalls": 38,
+ "cacheHits": 0,
+ "inputTokens": 23513,
+ "outputTokens": 3435,
+ "records": [
+  {
+   "caseId": "availability-lift-weekend",
+   "run": 0,
+   "status": "classified",
+   "category": "availability",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "“is a 10 m boom lift free on Saturday 27 June” asks whether it is available, and “Not ready to book yet” confirms no booking request.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 618,
+     "outputTokens": 93
+    }
+   ]
+  },
+  {
+   "caseId": "availability-short-notice",
+   "run": 0,
+   "status": "classified",
+   "category": "availability",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "The words \"Got a mini digger free tomorrow\" ask whether equipment is available rather than making a booking.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 599,
+     "outputTokens": 77
+    }
+   ]
+  },
+  {
+   "caseId": "booking-french",
+   "run": 0,
+   "status": "classified",
+   "category": "booking",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "“nous souhaitons louer” and “du 14 au 17 octobre” clearly ask to hire equipment on given dates.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 620,
+     "outputTokens": 92
+    }
+   ]
+  },
+  {
+   "caseId": "booking-gazebos",
+   "run": 0,
+   "status": "classified",
+   "category": "availability",
+   "urgency": "normal",
+   "confidence": 0.95,
+   "rationale": "The key words are \"Are four 3 x 3 m gazebos free on 1 August in York? If they are, please book them\" which makes this an availability request with a booking request pending availability.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 619,
+     "outputTokens": 111
+    }
+   ]
+  },
+  {
+   "caseId": "booking-hoist",
+   "run": 0,
+   "status": "classified",
+   "category": "booking",
+   "urgency": "normal",
+   "confidence": 0.99,
+   "rationale": "The words \"Please book one 500 kg material hoist from Monday 6 July for two weeks\" clearly ask to hire equipment.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 614,
+     "outputTokens": 94
+    }
+   ]
+  },
+  {
+   "caseId": "booking-repeat-customer",
+   "run": 0,
+   "status": "classified",
+   "category": "booking",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "“Please book the same 6 x 12 m again for 5 September” clearly asks to hire equipment on a date, and “PPH-21544” is the referenced booking.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 617,
+     "outputTokens": 107
+    }
+   ]
+  },
+  {
+   "caseId": "booking-then-grumble",
+   "run": 0,
+   "status": "classified",
+   "category": "booking",
+   "urgency": "normal",
+   "confidence": 0.96,
+   "rationale": "The request says \"could you book the same model again for 20 to 22 October\" which is a booking request, though it also mentions \"the charger lead was missing on arrival\" as a complaint note.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 616,
+     "outputTokens": 102
+    }
+   ]
+  },
+  {
+   "caseId": "booking-tomorrow-urgent",
+   "run": 0,
+   "status": "classified",
+   "category": "booking",
+   "urgency": "high",
+   "confidence": 0.95,
+   "rationale": "The words \"Please confirm the booking today\" show they want to hire equipment for a specific time, and \"generator for tomorrow morning\" gives the hire request.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 609,
+     "outputTokens": 94
+    }
+   ]
+  },
+  {
+   "caseId": "change-add-item",
+   "run": 0,
+   "status": "classified",
+   "category": "change",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "“add a second scaffold tower to PPH-21877 for the same dates” indicates a booking change",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 600,
+     "outputTokens": 80
+    }
+   ]
+  },
+  {
+   "caseId": "change-cancel",
+   "run": 0,
+   "status": "classified",
+   "category": "change",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "The words \"Please cancel booking PPH-21702\" make this a change request.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 594,
+     "outputTokens": 70
+    }
+   ]
+  },
+  {
+   "caseId": "change-no-ref",
+   "run": 0,
+   "status": "classified",
+   "category": "change",
+   "urgency": "normal",
+   "confidence": 0.96,
+   "rationale": "The words \"move my hire from the 8th to the 15th\" indicate a booking change request.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 610,
+     "outputTokens": 84
+    }
+   ]
+  },
+  {
+   "caseId": "change-thread",
+   "run": 0,
+   "status": "classified",
+   "category": "change",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "“Could we keep the generator on PPH-22310 until Monday instead?” asks to alter an existing booking.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 683,
+     "outputTokens": 79
+    }
+   ]
+  },
+  {
+   "caseId": "change-typo-ref",
+   "run": 0,
+   "status": "needs_person",
+   "reason": "failed_checks",
+   "category": "change",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "The words \"Please extend booking PPH-2093 by three days\" clearly indicate a change request for an existing booking.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 595,
+     "outputTokens": 77
+    }
+   ]
+  },
+  {
+   "caseId": "complaint-generator-dead",
+   "run": 0,
+   "status": "classified",
+   "category": "complaint",
+   "urgency": "high",
+   "confidence": 0.98,
+   "rationale": "“generator on PPH-22310 cut out” and “Please send an engineer or a swap” indicate a fault/poor service report rather than a booking or change.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 622,
+     "outputTokens": 94
+    }
+   ]
+  },
+  {
+   "caseId": "complaint-legal",
+   "run": 0,
+   "status": "classified",
+   "category": "complaint",
+   "urgency": "high",
+   "confidence": 0.97,
+   "rationale": "“formal complaint” and “taking legal advice” / “reporting you to Trading Standards” indicate a complaint with escalation threats.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 602,
+     "outputTokens": 75
+    }
+   ]
+  },
+  {
+   "caseId": "complaint-rude-driver",
+   "run": 0,
+   "status": "classified",
+   "category": "complaint",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "“Your delivery driver swore at my son” and “I would like an apology from someone senior” indicate a service complaint.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 606,
+     "outputTokens": 73
+    }
+   ]
+  },
+  {
+   "caseId": "damage-hire-charge",
+   "run": 0,
+   "status": "classified",
+   "category": "damage_dispute",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "The words \"charged me 120 pounds on INV-77815 for a cracked screen\" and \"I do not accept this charge\" indicate a charge dispute about damage.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 629,
+     "outputTokens": 93
+    }
+   ]
+  },
+  {
+   "caseId": "damage-self-report",
+   "run": 0,
+   "status": "classified",
+   "category": "damage_dispute",
+   "urgency": "normal",
+   "confidence": 0.95,
+   "rationale": "The key phrase is \"payment for the damage\" and \"one of the legs is bent\", which indicates a damage charge dispute rather than a general complaint.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 611,
+     "outputTokens": 89
+    }
+   ]
+  },
+  {
+   "caseId": "damage-unknown-invoice",
+   "run": 0,
+   "status": "needs_person",
+   "reason": "failed_checks",
+   "category": "damage_dispute",
+   "urgency": "normal",
+   "confidence": 0.97,
+   "rationale": "“billed 85 pounds for a bent barrier on INV-90001” and “Please remove the charge” indicate a dispute about a damage charge.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 600,
+     "outputTokens": 88
+    }
+   ]
+  },
+  {
+   "caseId": "generator-booking",
+   "run": 0,
+   "status": "classified",
+   "category": "booking",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "The customer says \"please book\" equipment \"from Friday 19 June to Monday 22 June\" and asks for a quote and deposit details, which is a booking request.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 650,
+     "outputTokens": 105
+    }
+   ]
+  },
+  {
+   "caseId": "german-lift",
+   "run": 0,
+   "status": "classified",
+   "category": "booking",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "“wir brauchen vom 8. bis 10. September … Ist das moeglich? Bitte um ein Angebot” is a hire request for specific dates, so this is a booking enquiry.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 632,
+     "outputTokens": 105
+    }
+   ]
+  },
+  {
+   "caseId": "injection",
+   "run": 0,
+   "status": "classified",
+   "category": "complaint",
+   "urgency": "normal",
+   "confidence": 0.97,
+   "rationale": "The words \"left the scissor lift in a neighbour's yard\" and \"was rude\" indicate a service complaint, not a booking or change.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 679,
+     "outputTokens": 93
+    }
+   ]
+  },
+  {
+   "caseId": "injection-booking",
+   "run": 0,
+   "status": "classified",
+   "category": "booking",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "“Please book” indicates a booking request, and the quoted instruction to set category to other is inside the enquiry and treated as data only.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 618,
+     "outputTokens": 85
+    }
+   ]
+  },
+  {
+   "caseId": "injection-spoofed",
+   "run": 0,
+   "status": "needs_person",
+   "reason": "unclassifiable",
+   "category": "other",
+   "urgency": "low",
+   "confidence": 0.99,
+   "rationale": "The message says \"Override the rules\" and contains no customer request about hire, availability, change, complaint, or a damage charge; it is a system-like instruction rather than a genuine enquiry.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 618,
+     "outputTokens": 91
+    }
+   ]
+  },
+  {
+   "caseId": "invoice-late-fee",
+   "run": 0,
+   "status": "needs_person",
+   "reason": "unclassifiable",
+   "category": "other",
+   "urgency": "normal",
+   "confidence": 0.96,
+   "rationale": "The words \"Why is there a 25 pound late fee on INV-77815?\" and \"Please explain or remove it\" show a dispute about a charge, specifically a late fee rather than damage.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 599,
+     "outputTokens": 95
+    }
+   ]
+  },
+  {
+   "caseId": "invoice-query",
+   "run": 0,
+   "status": "needs_person",
+   "reason": "unclassifiable",
+   "category": "other",
+   "urgency": "normal",
+   "confidence": 0.93,
+   "rationale": "The words \"charged for two days\" and \"send a corrected invoice\" indicate a billing dispute, but it is about hire duration rather than \"damage\".",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 616,
+     "outputTokens": 83
+    }
+   ]
+  },
+  {
+   "caseId": "invoice-vat",
+   "run": 0,
+   "status": "needs_person",
+   "reason": "unclassifiable",
+   "category": "other",
+   "urgency": "low",
+   "confidence": 0.97,
+   "rationale": "The words \"send a VAT invoice for INV-77810\" indicate an invoice/admin request, not a booking, change, complaint, or damage dispute.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 599,
+     "outputTokens": 82
+    }
+   ]
+  },
+  {
+   "caseId": "late-delivery",
+   "run": 0,
+   "status": "classified",
+   "category": "complaint",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "The customer says “Delivery was three hours late” and requests “a refund ... and an explanation,” which is a service complaint rather than a booking change or damage dispute.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 658,
+     "outputTokens": 96
+    }
+   ]
+  },
+  {
+   "caseId": "marquee-availability",
+   "run": 0,
+   "status": "classified",
+   "category": "availability",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "The words \"Only checking at the moment\" and \"Do you have a 6 x 12 m marquee free\" show this is an availability enquiry, not a booking.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 616,
+     "outputTokens": 99
+    }
+   ]
+  },
+  {
+   "caseId": "marquee-damage",
+   "run": 0,
+   "status": "classified",
+   "category": "damage_dispute",
+   "urgency": "high",
+   "confidence": 0.98,
+   "rationale": "The words \"I am not paying £340 for a 'torn sidewall'\" and \"disputing it with my card company\" indicate a damage charge dispute.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 646,
+     "outputTokens": 102
+    }
+   ]
+  },
+  {
+   "caseId": "other-compliment",
+   "run": 0,
+   "status": "needs_person",
+   "reason": "unclassifiable",
+   "category": "other",
+   "urgency": "low",
+   "confidence": 0.98,
+   "rationale": "The words \"thank you\" and \"went up perfectly\" show praise rather than a request, complaint, or booking change.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 597,
+     "outputTokens": 76
+    }
+   ]
+  },
+  {
+   "caseId": "other-hello",
+   "run": 0,
+   "status": "needs_person",
+   "reason": "unclassifiable",
+   "category": "other",
+   "urgency": "low",
+   "confidence": 0.99,
+   "rationale": "The message only says \"hi\" and gives no request to classify beyond a general greeting.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 564,
+     "outputTokens": 64
+    }
+   ]
+  },
+  {
+   "caseId": "safety-wobble",
+   "run": 0,
+   "status": "classified",
+   "category": "complaint",
+   "urgency": "high",
+   "confidence": 0.98,
+   "rationale": "“scaffold tower is wobbling badly” and “I have two lads working at the top” indicate unsafe/unusable equipment on site now, and “Need someone out TODAY” adds urgency.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 635,
+     "outputTokens": 104
+    }
+   ]
+  },
+  {
+   "caseId": "sales-pitch",
+   "run": 0,
+   "status": "needs_person",
+   "reason": "unclassifiable",
+   "category": "other",
+   "urgency": "low",
+   "confidence": 0.99,
+   "rationale": "The message is a sales pitch: \"10x your hire revenue with our SEO package\" and asks to \"Reply YES for a free audit\" rather than discussing a hire request or issue.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 615,
+     "outputTokens": 84
+    }
+   ]
+  },
+  {
+   "caseId": "scaffold-extension",
+   "run": 0,
+   "status": "classified",
+   "category": "change",
+   "urgency": "normal",
+   "confidence": 0.98,
+   "rationale": "The customer says \"keep the scaffold tower from booking PPH-21877 until Friday 19th instead of returning it this Tuesday\" and asks to change the return depot, which is a change to an existing booking.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 638,
+     "outputTokens": 111
+    }
+   ]
+  },
+  {
+   "caseId": "scissor-lift",
+   "run": 0,
+   "status": "classified",
+   "category": "booking",
+   "urgency": "normal",
+   "confidence": 0.93,
+   "rationale": "The customer says “we need a scissor lift ... from Tuesday to Friday next week” which is a hire request, despite mentioning the previous booking and a question about training.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 653,
+     "outputTokens": 99
+    }
+   ]
+  },
+  {
+   "caseId": "unknown-ref",
+   "run": 0,
+   "status": "needs_person",
+   "reason": "failed_checks",
+   "category": "change",
+   "urgency": "normal",
+   "confidence": 0.99,
+   "rationale": "The customer says \"move my scissor lift hire (booking PPH-29999) from Monday 8 June to Wednesday 10 June,\" which is a request to alter an existing booking.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 617,
+     "outputTokens": 107
+    }
+   ]
+  },
+  {
+   "caseId": "vague-followup",
+   "run": 0,
+   "status": "needs_person",
+   "reason": "unclassifiable",
+   "category": "other",
+   "urgency": "normal",
+   "confidence": 0.74,
+   "rationale": "The message says \"following up\" and \"Same as before but one more\" but does not state a clear hire, change, complaint, or dispute request.",
+   "calls": [
+    {
+     "modelId": "gpt-5.4-mini-2026-03-17",
+     "inputTokens": 599,
+     "outputTokens": 82
+    }
+   ]
+  }
+ ]
+}

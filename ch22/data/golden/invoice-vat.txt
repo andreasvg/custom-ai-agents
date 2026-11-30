@@ -1,0 +1,5 @@
+From: Accounts <accounts@harrisjoinery.example>
+Subject: VAT invoice for INV-77810
+
+Please could you send a VAT invoice for INV-77810 with our company
+registration number added, for our accounts team. Thanks.
